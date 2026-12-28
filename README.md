@@ -65,7 +65,7 @@ This repository provides **comprehensive reverse-engineering research**, **devic
 | **Front Backlight & Skin Tone Fix** | Eliminates ashy/grey distortion in backlit selfies, restoring warm melanin chrominance and facial shadow exposure. | Pixel 6 → 10 |
 | **100% Display Backlight** | In-app toggle forcing full screen brightness during active viewfinder sessions for clear outdoor sunlight visibility. | Pixel 6 → 10 |
 | **Creator Suite** | Floating Teleprompter HUD with auto-scroll, live microphone VU visualizer, and composition framing guides (9:16, 1:1). | Pixel 6 → 10 |
-| **Add Me (Backport)** | Backports Add Me to Pixel 8 series using ARCore tracking and bundled non-TPU models. | Pixel 8 Series |
+| **Add Me (Backport)** | Backports Add Me to Pixel 8 series and Pixel Fold (felix, Tensor G2) using ARCore tracking and bundled non-TPU models. | Pixel 8 Series + Pixel Fold |
 | **Photo Timestamp Watermarks** | Configurable in-app watermark section (with 24-hour format) to stamp device model, date, and time onto saved photos. | Pixel 6 → 10 |
 | **Smooth Video Zoom** | Distance-based log-space easing on video zoom buttons for fluid lens and zoom transitions. | Pixel 6 → 10 |
 | **Fast Selfie Shutter & Android 16** | Buffered HDR+ front-camera capture to cut shutter lag, plus Android 16 Camera2 & startup compatibility. | Pixel 6 → 10 |
@@ -139,7 +139,7 @@ Tested on physical hardware and verified through Dalvik bytecode and native bina
 - [ ] **Photos App Project Album Integration**: Neutralized to prevent signature mismatch gRPC authentication exceptions with Google Photos.
 
 ### Future Scope
-- [x] **Add Me Backport (Pixel 8 Series)**: Enabled in v1.1.5 using ARCore tracking and bundled non-TPU models.
+- [x] **Add Me Backport (Pixel 8 Series + Pixel Fold felix)**: Enabled in v1.1.5 using ARCore tracking and bundled non-TPU models. Pixel Fold (felix, Tensor G2) added in v1.1.6-felix — same CPU / ARCore path, no TPU; stitching will be slower than on Pixel 8 and the merged photo may fail on some scenes (see BSG's test-phase warning for Add Me).
 - [ ] **Best Take** backporting research.
 
 ---

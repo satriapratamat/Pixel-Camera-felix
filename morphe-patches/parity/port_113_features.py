@@ -92,7 +92,9 @@ INT_OVERRIDES = {
     "camera.zoom_curve_control_preset": 8,
 }
 
-PIXEL_8 = ("shiba", "husky", "akita")
+# Pixel 8 backport bucket. felix = Pixel Fold gen 1 (Tensor G2): same
+# CPU / ARCore Add Me path as the Pixel 8 series, no TPU.
+PIXEL_8 = ("shiba", "husky", "akita", "felix")
 PIXEL_6_7 = ("oriole", "raven", "bluejay", "panther", "cheetah", "lynx")
 PIXEL_9_10 = (
     "tokay", "caiman", "komodo", "comet", "tegu",

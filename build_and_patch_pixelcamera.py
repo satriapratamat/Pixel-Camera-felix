@@ -1193,7 +1193,9 @@ def patch_ksf_smali():
             add_me_device_checks = {}
             for label, devices in (
                 # Pixel 8, 8 Pro, and 8a use the backported capture path.
-                ("backport", ("shiba", "husky", "akita")),
+                # Pixel Fold (felix, Tensor G2) joins this backport: same
+                # CPU / ARCore path, no TPU.
+                ("backport", ("shiba", "husky", "akita", "felix")),
                 # Pixel 6 and 7 series.
                 ("disable_flag", ("oriole", "raven", "bluejay", "panther", "cheetah", "lynx")),
                 # Pixel 9 through 11 use their native capture path.

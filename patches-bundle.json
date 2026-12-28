@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-09T22:57:00",
-  "description": "Pixel Camera 11.3 (v1.1.6): Ported to Pixel Camera 11.3.038.1025013078.20 with Custom Looks (.cube 3D LUT import, live viewfinder preview, capture rendering, intensity & polish controls), Gallery Selector (TomtePhotoViewer), Video HDR settings integration, 24-hour Photo Timestamp option, 10 Camera Looks with capture-time Look preservation, Front Backlight Skin Tone & Melanin Protection, Pro Manual Controls, 10x Quick Zoom, Creator Suite, Add Me Backport (Pixel 8 Series), Separate RAW Folder, AV1 Video Encoding, 4K 60 FPS 10-bit HDR, and Clone Companion.",
+  "description": "Pixel Camera 11.3 (v1.1.6-felix): Ported to Pixel Camera 11.3.038.1025013078.20 with Custom Looks (.cube 3D LUT import, live viewfinder preview, capture rendering, intensity & polish controls), Gallery Selector (TomtePhotoViewer), Video HDR settings integration, 24-hour Photo Timestamp option, 10 Camera Looks with capture-time Look preservation, Front Backlight Skin Tone & Melanin Protection, Pro Manual Controls, 10x Quick Zoom, Creator Suite, Add Me Backport (Pixel 8 Series + Pixel Fold felix), Separate RAW Folder, AV1 Video Encoding, 4K 60 FPS 10-bit HDR, and Clone Companion.",
   "download_url": "https://github.com/Akshayykadam/Pixel-Camera/releases/download/1.1.6/morphe-patches-pixelcamera-1.1.6.mpp",
   "signature_download_url": "",
-  "version": "1.1.6"
+  "version": "1.1.6-felix"
 }

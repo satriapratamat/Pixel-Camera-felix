@@ -7265,6 +7265,16 @@
 
     if-nez v1, :cond_cottage_pixel8
 
+    # Pixel Fold (felix, Tensor G2) joins the Pixel 8 backport:
+    # same CPU / ARCore path, no TPU. See cond_cottage_pixel8 below.
+    const-string v1, "felix"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_cottage_pixel8
+
     const-string v1, "camera.cottage_use_tpu"
 
     invoke-virtual {v1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
